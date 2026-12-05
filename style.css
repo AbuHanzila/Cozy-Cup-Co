@@ -1,0 +1,608 @@
+/* ---------- 1. COLORS (change them here, they update everywhere) ---------- */
+:root {
+  --black: #0c0c0c;
+  --charcoal: #161616;
+  --line: #2a2418;
+  --gold: #d4af5f;
+  --gold-light: #ecd596;
+  --gold-dark: #a8832f;
+  --ivory: #f4ecd8;
+  --muted: #b9ae94;
+}
+
+/* ---------- 2. BASIC RESET ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--black);
+  color: var(--ivory);
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ---------- 3. TEXT ---------- */
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  color: var(--gold);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 48px;
+}
+
+h2 {
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+p {
+  color: var(--muted);
+  max-width: 600px;
+}
+
+/* ---------- 4. LAYOUT HELPERS ---------- */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.section-sub {
+  text-align: center;
+  margin: 0 auto 48px;
+}
+
+.divider {
+  width: 90px;
+  height: 2px;
+  background: var(--gold);
+  border: 0;
+  margin: 16px auto 40px;
+}
+
+.stack {
+  display: grid;
+  gap: 40px;
+}
+
+/* ---------- 5. HEADER / NAVIGATION ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--black);
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand img {
+  height: 60px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--gold-light);
+  border-bottom: 1px solid var(--gold);
+}
+
+/* Hidden on desktop, shown in the tablet breakpoint below */
+.nav-toggle,
+.nav-burger {
+  display: none;
+}
+
+/* ---------- 6. BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--gold);
+  color: #15110a;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--gold-light);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold-light);
+  border: 1px solid var(--gold);
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: #15110a;
+}
+
+.nav-links .btn {
+  color: #15110a;
+  padding: 10px 20px;
+}
+
+/* ---------- 7. PHOTO PLACEHOLDERS ---------- */
+/* Replace the div with: <img class="photo" src="images/pic.jpg" alt="..."> */
+.photo {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  background: #1b140a;
+  border: 1px solid var(--gold-dark);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.photo span {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold-dark);
+  padding: 12px;
+}
+
+img.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ---------- 8. HERO (big banner at top of home page) ---------- */
+.hero {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  background: #14100a;
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.hero .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero h1 {
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.hero h2 {
+  text-align: left;
+  color: var(--ivory);
+  font-size: 22px;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero .photo {
+  aspect-ratio: 5 / 4;
+}
+
+/* Smaller banner for inner pages */
+.page-hero {
+  padding: 72px 0 48px;
+  text-align: center;
+  background: #14100a;
+  border-bottom: 1px solid var(--line);
+}
+
+.page-hero p {
+  margin: 16px auto 0;
+}
+
+/* ---------- 9. CARDS AND GRIDS ---------- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.feature {
+  text-align: center;
+}
+
+.feature .photo {
+  margin-bottom: 16px;
+}
+
+.feature h3 {
+  margin-bottom: 4px;
+}
+
+.feature p {
+  margin: 0 auto;
+  font-size: 15px;
+}
+
+/* Two columns: text + photo */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.split.reverse .photo {
+  order: 2;
+}
+
+.split h2 {
+  text-align: left;
+}
+
+.split p + p {
+  margin-top: 16px;
+}
+
+.band {
+  background: var(--charcoal);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.card {
+  background: var(--charcoal);
+  border: 1px solid var(--line);
+  border-top: 2px solid var(--gold);
+  padding: 32px;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+}
+
+.card p + p {
+  margin-top: 6px;
+}
+
+.hours li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 6px 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* ---------- 10. MENU PAGE ---------- */
+.menu-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.menu-tabs a {
+  padding: 8px 22px;
+  border: 1px solid var(--gold-dark);
+  color: var(--gold-light);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.menu-tabs a:hover {
+  background: var(--gold);
+  color: #15110a;
+}
+
+.menu-category {
+  padding: 64px 0 16px;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px 56px;
+}
+
+.menu-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-item .row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.menu-item .name {
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.menu-item .dots {
+  flex: 1;
+  border-bottom: 1px dotted var(--gold-dark);
+}
+
+.menu-item .price {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.menu-item p {
+  font-size: 14px;
+}
+
+.note {
+  text-align: center;
+  font-size: 14px;
+  margin: 48px auto 0;
+}
+
+/* ---------- 11. FORMS ---------- */
+form {
+  display: grid;
+  gap: 18px;
+}
+
+label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold-light);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 16px;
+  background: var(--black);
+  color: var(--ivory);
+  border: 1px solid var(--gold-dark);
+  border-radius: 2px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+fieldset {
+  border: 1px solid var(--gold-dark);
+  padding: 16px 20px;
+  border-radius: 2px;
+}
+
+legend {
+  padding: 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+
+.checks label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 15px;
+  color: var(--ivory);
+}
+
+.checks input {
+  width: auto;
+  margin: 0;
+}
+
+/* ---------- 12. FOOTER ---------- */
+.site-footer {
+  background: var(--black);
+  border-top: 1px solid var(--gold-dark);
+  padding: 56px 0 24px;
+  margin-top: 64px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr 1.2fr;
+  gap: 32px;
+}
+
+.site-footer h4 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold);
+  margin-bottom: 14px;
+}
+
+.site-footer li,
+.site-footer p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.site-footer a:hover {
+  color: var(--gold-light);
+}
+
+.footer-logo {
+  height: 70px;
+  margin-bottom: 12px;
+}
+
+.copyright {
+  border-top: 1px solid var(--line);
+  margin-top: 40px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  max-width: none;
+}
+
+/* ---------- 13. TABLET (screens 860px wide or less) ---------- */
+@media (max-width: 860px) {
+  /* Stack everything into one column */
+  .hero .container,
+  .split,
+  .grid-3,
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+
+  .split.reverse .photo {
+    order: 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Mobile menu: hidden checkbox + "Menu" button */
+  .nav {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: block;
+    position: absolute;
+    opacity: 0;
+  }
+
+  .nav-burger {
+    display: block;
+    cursor: pointer;
+    color: var(--gold);
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid var(--gold-dark);
+    padding: 8px 14px;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    background: var(--black);
+    border-bottom: 1px solid var(--gold-dark);
+    padding: 16px 4%;
+  }
+
+  .nav-links li {
+    width: 100%;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* When the checkbox is ticked, show the links */
+  .nav-toggle:checked ~ .nav-links {
+    display: flex;
+  }
+}
+
+/* ---------- 14. PHONE (screens 520px wide or less) ---------- */
+@media (max-width: 520px) {
+  .checks {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- 15. ABOUT PAGE ---------- */
+/* Team job titles */
+.role {
+  color: var(--gold-light);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Years in Our journey */
+.year {
+  color: var(--gold);
+}
+
+/* ---------- 16. LOCATIONS PAGE ---------- */
+/* Space above opening hours */
+.card .hours {
+  margin-top: 16px;
+}
