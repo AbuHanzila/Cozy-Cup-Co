@@ -136,7 +136,7 @@ p {
   border-bottom: 1px solid var(--gold);
 }
 
-/* Hidden on desktop, shown on mobile (see section 14) */
+/* Hidden on desktop, shown in the tablet breakpoint below */
 .nav-toggle,
 .nav-burger {
   display: none;
@@ -296,7 +296,7 @@ img.photo {
   text-align: left;
 }
 
-.split p+p {
+.split p + p {
   margin-top: 16px;
 }
 
@@ -317,7 +317,7 @@ img.photo {
   margin-bottom: 12px;
 }
 
-.card p+p {
+.card p + p {
   margin-top: 6px;
 }
 
@@ -513,7 +513,6 @@ legend {
 
 /* ---------- 13. TABLET (screens 860px wide or less) ---------- */
 @media (max-width: 860px) {
-
   /* Stack everything into one column */
   .hero .container,
   .split,
@@ -572,7 +571,7 @@ legend {
   }
 
   /* When the checkbox is ticked, show the links */
-  .nav-toggle:checked~.nav-links {
+  .nav-toggle:checked ~ .nav-links {
     display: flex;
   }
 }
@@ -586,4 +585,24 @@ legend {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* ---------- 15. ABOUT PAGE ---------- */
+/* Team job titles */
+.role {
+  color: var(--gold-light);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Years in Our journey */
+.year {
+  color: var(--gold);
+}
+
+/* ---------- 16. LOCATIONS PAGE ---------- */
+/* Space above opening hours */
+.card .hours {
+  margin-top: 16px;
 }
