@@ -91,11 +91,6 @@ p {
   margin: 16px auto 40px;
 }
 
-.stack {
-  display: grid;
-  gap: 40px;
-}
-
 /* ---------- 5. HEADER / NAVIGATION ---------- */
 .site-header {
   position: sticky;
@@ -296,7 +291,7 @@ img.photo {
   text-align: left;
 }
 
-.split p + p {
+.split p+p {
   margin-top: 16px;
 }
 
@@ -317,7 +312,7 @@ img.photo {
   margin-bottom: 12px;
 }
 
-.card p + p {
+.card p+p {
   margin-top: 6px;
 }
 
@@ -399,72 +394,7 @@ img.photo {
   margin: 48px auto 0;
 }
 
-/* ---------- 11. FORMS ---------- */
-form {
-  display: grid;
-  gap: 18px;
-}
-
-label {
-  font-size: 13px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--gold-light);
-}
-
-input,
-textarea,
-select {
-  width: 100%;
-  margin-top: 6px;
-  padding: 12px 16px;
-  background: var(--black);
-  color: var(--ivory);
-  border: 1px solid var(--gold-dark);
-  border-radius: 2px;
-  font: inherit;
-}
-
-textarea {
-  min-height: 140px;
-  resize: vertical;
-}
-
-fieldset {
-  border: 1px solid var(--gold-dark);
-  padding: 16px 20px;
-  border-radius: 2px;
-}
-
-legend {
-  padding: 0 8px;
-  font-size: 13px;
-  text-transform: uppercase;
-  color: var(--gold-light);
-}
-
-.checks {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px 16px;
-}
-
-.checks label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  text-transform: none;
-  letter-spacing: 0;
-  font-size: 15px;
-  color: var(--ivory);
-}
-
-.checks input {
-  width: auto;
-  margin: 0;
-}
-
-/* ---------- 12. FOOTER ---------- */
+/* ---------- 11. FOOTER ---------- */
 .site-footer {
   background: var(--black);
   border-top: 1px solid var(--gold-dark);
@@ -511,8 +441,9 @@ legend {
   max-width: none;
 }
 
-/* ---------- 13. TABLET (screens 860px wide or less) ---------- */
+/* ---------- 12. TABLET (screens 860px wide or less) ---------- */
 @media (max-width: 860px) {
+
   /* Stack everything into one column */
   .hero .container,
   .split,
@@ -571,23 +502,19 @@ legend {
   }
 
   /* When the checkbox is ticked, show the links */
-  .nav-toggle:checked ~ .nav-links {
+  .nav-toggle:checked~.nav-links {
     display: flex;
   }
 }
 
-/* ---------- 14. PHONE (screens 520px wide or less) ---------- */
+/* ---------- 13. PHONE (screens 520px wide or less) ---------- */
 @media (max-width: 520px) {
-  .checks {
-    grid-template-columns: 1fr;
-  }
-
   .footer-grid {
     grid-template-columns: 1fr;
   }
 }
 
-/* ---------- 15. ABOUT PAGE ---------- */
+/* ---------- 14. ABOUT PAGE ---------- */
 /* Team job titles */
 .role {
   color: var(--gold-light);
@@ -601,8 +528,196 @@ legend {
   color: var(--gold);
 }
 
-/* ---------- 16. LOCATIONS PAGE ---------- */
+/* ---------- 15. LOCATIONS PAGE ---------- */
 /* Space above opening hours */
 .card .hours {
   margin-top: 16px;
+}
+
+
+/* ---------- 16. CONTACT PAGE ---------- */
+/* Add class="contact-page" to the body tag on the Contact page. */
+
+/* ----- Page layout ----- */
+
+/* Two form columns, lined up at the top */
+.split-top {
+  align-items: start;
+}
+
+/* Space between a heading and its form */
+.stack {
+  display: grid;
+  gap: 40px;
+}
+
+/* ----- Forms ----- */
+form {
+  display: grid;
+  gap: 18px;
+}
+
+label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--gold-light);
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 16px;
+  background: var(--black);
+  color: var(--ivory);
+  border: 1px solid var(--gold-dark);
+  border-radius: 2px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+/* ----- Tick-box group (Items) ----- */
+fieldset {
+  border: 1px solid var(--gold-dark);
+  padding: 16px 20px;
+  border-radius: 2px;
+}
+
+legend {
+  padding: 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.checks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+}
+
+.checks label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 15px;
+  color: var(--ivory);
+}
+
+.checks input {
+  width: auto;
+  margin: 0;
+}
+
+/* On phones (520px wide or less) tick-boxes go into one column */
+@media (max-width: 520px) {
+  .checks {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ----- Contact page styling (needs class="contact-page" on <body>) ----- */
+
+/* Contact page body spacing */
+.contact-page {
+  margin: 30px;
+}
+
+/* Contact page main heading */
+.contact-page h1 {
+  text-align: center;
+}
+
+/* Contact page secondary heading */
+.contact-page h2 {
+  color: #251b03;
+  text-align: center;
+  background-color: #f1c6687e;
+}
+
+/* Contact page paragraphs */
+.contact-page p {
+  text-align: center;
+}
+
+/* Contact page form fields */
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+  background-color: var(--charcoal);
+  color: white;
+  padding: 10px;
+  border: 1px solid var(--gold);
+}
+
+/* Contact page buttons */
+.contact-page button {
+  background-color: var(--gold);
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Contact page button hover */
+.contact-page button:hover {
+  background-color: var(--gold-light);
+}
+
+/* Contact page footer */
+.contact-page footer {
+  background-color: var(--charcoal);
+  padding: 25px;
+}
+
+/* Contact page footer layout */
+.contact-page .footer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Contact page footer columns */
+.contact-page .footer-info div {
+  width: 33.33%;
+}
+
+.contact-page .footer-info div:first-child {
+  text-align: left;
+}
+
+.contact-page .footer-info div:nth-child(2) {
+  text-align: center;
+}
+
+.contact-page .footer-info div:last-child {
+  text-align: right;
+}
+
+/* Contact page footer headings */
+.contact-page .footer-info h3 {
+  color: var(--gold);
+}
+
+/* Contact page footer text and links */
+.contact-page .footer-info p,
+.contact-page .footer-info a {
+  color: var(--ivory);
+  text-decoration: none;
+}
+
+/* Contact page copyright */
+.contact-page .copyright {
+  text-align: center;
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px solid var(--gold-dark);
 }

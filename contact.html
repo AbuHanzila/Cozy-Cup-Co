@@ -1,134 +1,226 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Contact - Cozy Cup</title>
-
-    <link rel="stylesheet" href="contact.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Cozy Cup Co.</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
 </head>
-
-<!-- Header -->
-
-<header class="site-header">
-        <div class="container nav">
-
-            <a class="brand" href="index.html">
-                <img src="images/logo.png" alt="Cozy Cup Co. home">
-            </a>
-
-            <!-- Mobile menu button. Keep the checkbox and label BEFORE the <ul>,
-           or the menu will stop opening on phones. -->
-            <input type="checkbox" id="nav-toggle" class="nav-toggle">
-            <label for="nav-toggle" class="nav-burger">Menu</label>
-
-            <ul class="nav-links">
-                <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="locations.html">Locations</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a class="btn" href="contact.html#order">Order now</a></li>
-            </ul>
-
-        </div>
-    </header>
 
 <body>
 
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container nav">
 
-    <h2>Contact Us</h2>
-    <p>Welcome! You can contact us or place your order here.</p>
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Cozy Cup Co. home">
+      </a>
 
-    <hr>
+      <!-- Keep the checkbox and label BEFORE the <ul> -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger">Menu</label>
 
-    <h2>Place Order </h2>
-
-    <form>
-
-        <label>Your Name:</label>
-        <input type="text" placeholder="Enter your name">
-        <br><br>
-
-        <label>Phone Number:</label>
-        <input type="tel" placeholder="Enter phone number">
-        <br><br>
-
-        <label>I want :</label>
-        <select>
-            <option>Shake</option>
-            <option>Coffee</option>
-            <option>Tea</option>
-            <option>Snacks</option>
-        </select>
-        <br><br>
-
-        <label>Flavour :</label>
-        <input type="text" placeholder="Enter Flavour">
-        <br><br>
-
-        <label>Delivary Address :</label>
-        <br>
-        <textarea rows="4" cols="30" placeholder="Write here"></textarea>
-        <br><br>
-
-        <button type="submit">Place Order</button>
-
-    </form>
-
-    <hr>
-
-    <h2>Send Us a Message</h2>
-
-    <form>
-
-        <label>Name:</label>
-        <input type="text" placeholder="Your name">
-        <br><br>
-
-        <label>Email:</label>
-        <input type="email" placeholder="Your email">
-        <br><br>
-
-        <label>Message:</label>
-        <br>
-        <textarea rows="4" cols="30"></textarea>
-        <br><br>
-
-        <button type="submit">Send Message</button>
-
-    </form>
-
-   
-<!-- Footer -->
-
-<footer>
-
-    <div class="footer-info">
-
-        <div>
-            <h3>Email</h3>
-            <li><a href="mailto:cozy@cozycupco.com">cozy@cozycupco.com</a></li>
-        </div>
-
-        <div>
-            <h3>Phone</h3>
-            <p><a href="tel:(+92) 3001234567">(+92) 3001234567</a></li></p>
-        </div>
-
-        <div>
-            <h3>Follow Us</h3>
-            <a href="https://instagram.com/cozycupco">Instagram</a>
-            |
-            <a href="https://facebook.com/cozycupco">Facebook</a>
-        </div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="btn" href="contact.html#order">Order now</a></li>
+      </ul>
 
     </div>
+  </header>
 
-    <p class="copyright">
-        Copyright 2026 Cozy Cup Cafe
-    </p>
 
-</footer>
+  <main>
 
+    <!-- ===== PAGE TITLE ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact &amp; orders</h1>
+        <p>Order for pickup or send us a message.</p>
+      </div>
+    </section>
+
+
+    <!-- ===== TWO FORMS SIDE BY SIDE =====
+         Left column:  pickup order form  (id="order")
+         Right column: message form + contact card (id="message")
+
+         How the forms work: when someone clicks Send, their own email app
+         opens with the answers filled in (that is what "mailto:" does).
+         "required" means the browser won't send until the field is filled.
+         Each <label for="x"> connects to the input with id="x". -->
+    <section class="section" id="order">
+      <div class="container split split-top">
+
+
+        <!-- LEFT: pickup order -->
+        <div class="stack">
+
+          <div>
+            <h2>Order for pickup</h2>
+            <p>Choose your items and a pickup time. Your email app opens with the order filled in. Send it and we will
+              confirm by reply.</p>
+          </div>
+
+          <form action="mailto:hello@cozycupco.com?subject=Pickup%20order" method="post" enctype="text/plain">
+
+            <div>
+              <label for="o-name">Name</label>
+              <input id="o-name" name="Name" type="text" required>
+            </div>
+
+            <div>
+              <label for="o-phone">Phone</label>
+              <input id="o-phone" name="Phone" type="tel" required>
+            </div>
+
+            <div>
+              <label for="o-loc">Pickup location</label>
+              <select id="o-loc" name="Pickup location">
+                <option>Brew Street</option>
+                <option>Riverside</option>
+                <option>Old Town</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="o-time">Pickup time</label>
+              <input id="o-time" name="Pickup time" type="time" required>
+            </div>
+
+            <!-- Tick boxes: the customer can pick more than one item -->
+            <fieldset>
+              <legend>Items</legend>
+              <div class="checks">
+                <label><input type="checkbox" name="Item" value="Oat Milk Latte"> Oat Milk Latte</label>
+                <label><input type="checkbox" name="Item" value="Cappuccino"> Cappuccino</label>
+                <label><input type="checkbox" name="Item" value="Cold Brew"> Cold Brew</label>
+                <label><input type="checkbox" name="Item" value="Masala Chai"> Masala Chai</label>
+                <label><input type="checkbox" name="Item" value="Salted Caramel Shake"> Salted Caramel Shake</label>
+                <label><input type="checkbox" name="Item" value="Almond Croissant"> Almond Croissant</label>
+                <label><input type="checkbox" name="Item" value="Banana Bread"> Banana Bread</label>
+                <label><input type="checkbox" name="Item" value="Coffee beans 250g"> Coffee beans 250g</label>
+              </div>
+            </fieldset>
+
+            <div>
+              <label for="o-notes">Notes (quantities, milk, allergies)</label>
+              <textarea id="o-notes" name="Notes"></textarea>
+            </div>
+
+            <button class="btn" type="submit">Send order</button>
+
+          </form>
+        </div>
+
+
+        <!-- RIGHT: message form + direct contact -->
+        <div class="stack" id="message">
+
+          <div>
+            <h2>Send a message</h2>
+            <p>Questions, events or catering. We reply within one working day.</p>
+          </div>
+
+          <form action="mailto:hello@cozycupco.com?subject=Website%20message" method="post" enctype="text/plain">
+
+            <div>
+              <label for="name">Name</label>
+              <input id="name" name="Name" type="text" required>
+            </div>
+
+            <div>
+              <label for="email">Email</label>
+              <input id="email" name="Email" type="email" required>
+            </div>
+
+            <div>
+              <label for="topic">Topic</label>
+              <select id="topic" name="Topic">
+                <option>General question</option>
+                <option>Event or catering</option>
+                <option>Feedback</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message-text">Message</label>
+              <textarea id="message-text" name="Message" required></textarea>
+            </div>
+
+            <button class="btn" type="submit">Send message</button>
+
+          </form>
+
+          <div class="card">
+            <h3>Reach us directly</h3>
+            <p>Email: <a href="mailto:hello@cozycupco.com">hello@cozycupco.com</a></p>
+            <p>Phone: <a href="tel:+15551234587">(555) 123-4587</a></p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+        <div>
+          <img class="footer-logo" src="images/logo.png" alt="Cozy Cup Co.">
+          <p>Warmth in every sip.</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>125 Brew St, Cityville</li>
+            <li>Mon–Fri 7am–8pm</li>
+            <li>Sat–Sun 8am–9pm</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@cozycupco.com">hello@cozycupco.com</a></li>
+            <li><a href="tel:+15551234587">(555) 123-4587</a></li>
+            <li>
+              <a href="https://instagram.com/cozycupco" target="_blank">Instagram</a> ·
+              <a href="https://facebook.com/cozycupco" target="_blank">Facebook</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2026 Cozy Cup Co. Sample website created for a class assignment. All names and details
+        are fictional.</p>
+
+    </div>
+  </footer>
 
 </body>
+
 </html>
