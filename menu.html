@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Cozy Cup Co.</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header">
+    <div class="container nav">
+
+      <a class="brand" href="index.html">
+        <img src="images/logo.png" alt="Cozy Cup Co. home">
+      </a>
+
+      <!-- Mobile menu button. Keep the checkbox and label BEFORE the <ul>,
+           or the menu will stop opening on phones. -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger">Menu</label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="locations.html">Locations</a></li>
+        <li><a href="contact-simple.html">Contact</a></li>
+        <li><a class="btn" href="contact-simple.html">Order now</a></li>
+      </ul>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ========== PAGE TITLE + CATEGORY BUTTONS ========== -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our menu</h1>
+        <p>Coffee, shakes, tea and snacks, made fresh through the day.</p>
+
+        <!-- These links jump down the page to the sections below.
+             Each href (#coffee) must match an id further down. -->
+        <nav class="menu-tabs">
+          <a href="#coffee">Coffee</a>
+          <a href="#shakes">Shakes</a>
+          <a href="#tea">Tea</a>
+          <a href="#snacks">Snacks</a>
+        </nav>
+      </div>
+    </section>
+
+
+    <div class="container">
+
+      <!-- Every menu item below follows this same pattern:
+
+           <li class="menu-item">
+             <div class="row">
+               <span class="name">ITEM NAME</span>
+               <span class="dots"></span>
+               <span class="price">$0.00</span>
+             </div>
+             <p>DESCRIPTION</p>
+           </li>
+
+           To add an item, copy one block and change the text. -->
+
+
+      <!-- ========== COFFEE ========== -->
+      <section class="menu-category" id="coffee">
+        <h2>Coffee</h2>
+        <hr class="divider">
+
+        <ul class="menu-list">
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Espresso</span>
+              <span class="dots"></span>
+              <span class="price">Rs 500</span>
+            </div>
+            <p>Double shot, rich crema.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Americano</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Espresso lengthened with hot water.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Cappuccino</span>
+              <span class="dots"></span>
+              <span class="price">Rs 550</span>
+            </div>
+            <p>Equal parts espresso, steamed milk and foam.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Oat Milk Latte</span>
+              <span class="dots"></span>
+              <span class="price">Rs 650</span>
+            </div>
+            <p>Espresso with steamed oat milk.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Ethiopian Pour-over</span>
+              <span class="dots"></span>
+              <span class="price">Rs 850</span>
+            </div>
+            <p>Single origin, brewed to order.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Cold Brew</span>
+              <span class="dots"></span>
+              <span class="price">Rs 650</span>
+            </div>
+            <p>Steeped 18 hours, served over ice.</p>
+          </li>
+
+        </ul>
+      </section>
+
+
+      <!-- ========== SHAKES ========== -->
+      <section class="menu-category" id="shakes">
+        <h2>Shakes</h2>
+        <hr class="divider">
+
+        <ul class="menu-list">
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Classic Vanilla</span>
+              <span class="dots"></span>
+              <span class="price">Rs 550</span>
+            </div>
+            <p>Vanilla bean ice cream, whole milk.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Dark Chocolate</span>
+              <span class="dots"></span>
+              <span class="price">Rs 700</span>
+            </div>
+            <p>70% cocoa chocolate, ice cream, cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Salted Caramel</span>
+              <span class="dots"></span>
+              <span class="price">Rs 750</span>
+            </div>
+            <p>House caramel, sea salt, whipped cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Coffee Shake</span>
+              <span class="dots"></span>
+              <span class="price">Rs 700</span>
+            </div>
+            <p>Espresso blended with vanilla ice cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Strawberry</span>
+              <span class="dots"></span>
+              <span class="price">Rs 650</span>
+            </div>
+            <p>Fresh strawberries and ice cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Pistachio</span>
+              <span class="dots"></span>
+              <span class="price">Rs 650</span>
+            </div>
+            <p>Roasted pistachio, ice cream, crushed nuts.</p>
+          </li>
+
+        </ul>
+      </section>
+
+
+      <!-- ========== TEA ========== -->
+      <section class="menu-category" id="tea">
+        <h2>Tea</h2>
+        <hr class="divider">
+
+        <ul class="menu-list">
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">English Breakfast</span>
+              <span class="dots"></span>
+              <span class="price">Rs 500</span>
+            </div>
+            <p>Bold black tea, served with milk on request.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Earl Grey</span>
+              <span class="dots"></span>
+              <span class="price">Rs 500</span>
+            </div>
+            <p>Black tea with bergamot.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Green Jasmine</span>
+              <span class="dots"></span>
+              <span class="price">Rs 500</span>
+            </div>
+            <p>Delicate and floral.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Masala Chai</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Spiced black tea simmered with milk.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Peppermint</span>
+              <span class="dots"></span>
+              <span class="price">Rs 550</span>
+            </div>
+            <p>Caffeine-free herbal infusion.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Iced Peach Tea</span>
+              <span class="dots"></span>
+              <span class="price">Rs 650</span>
+            </div>
+            <p>Black tea, peach, lightly sweetened.</p>
+          </li>
+
+        </ul>
+      </section>
+
+
+      <!-- ========== SNACKS ========== -->
+      <section class="menu-category" id="snacks">
+        <h2>Snacks</h2>
+        <hr class="divider">
+
+        <ul class="menu-list">
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Almond Croissant</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Butter pastry with almond cream.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Blueberry Muffin</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Soft, fruity and freshly baked.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Chocolate Chip Cookie</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Large, soft centre, sea salt.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Avocado Toast</span>
+              <span class="dots"></span>
+              <span class="price">Rs 1100</span>
+            </div>
+            <p>Sourdough, avocado, chilli flakes.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Cheese Toastie</span>
+              <span class="dots"></span>
+              <span class="price">Rs 550</span>
+            </div>
+            <p>Cheddar and mozzarella on sourdough.</p>
+          </li>
+
+          <li class="menu-item">
+            <div class="row">
+              <span class="name">Banana Bread</span>
+              <span class="dots"></span>
+              <span class="price">Rs 450</span>
+            </div>
+            <p>Served warm with butter.</p>
+          </li>
+
+        </ul>
+      </section>
+
+
+      <p class="note">Please ask us about allergens and dairy-free options.</p>
+
+    </div>
+  </main>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+          <img class="footer-logo" src="images/logo.png" alt="Cozy Cup Co.">
+          <p>Warmth in every sip.</p>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="locations.html">Locations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Visit</h4>
+          <ul>
+            <li>123 bahria Town, Karachi</li>
+            <li>Mon–Fri 11am–12pm</li>
+            <li>Sat–Sun 11am–1:30am</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:cozy@cozycupco.com">cozy@cozycupco.com</a></li>
+            <li><a href="tel:(+92) 3001234567">(+92) 3001234567</a></li>
+            <li>
+              <a href="https://instagram.com/cozycupco" target="_blank">Instagram</a> ·
+              <a href="https://facebook.com/cozycupco" target="_blank">Facebook</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <p class="copyright">© 2026 Cozy Cup Co. this website created for a educational perpose. All names and details are
+        fictional..</p>
+
+    </div>
+  </footer>
+
+</body>
+
+</html>

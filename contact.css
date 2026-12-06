@@ -1,0 +1,218 @@
+
+/* Header Design */
+:root {
+  --black: #0c0c0c;
+  --charcoal: #161616;
+  --line: #2a2418;
+  --gold: #d4af5f;
+  --gold-light: #ecd596;
+  --gold-dark: #a8832f;
+  --ivory: #f4ecd8;
+  --muted: #b9ae94;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--black);
+  color: var(--ivory);
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--black);
+  border-bottom: 1px solid var(--gold-dark);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.brand img {
+  height: 60px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a[aria-current="page"] {
+  color: var(--gold-light);
+  border-bottom: 1px solid var(--gold);
+}
+
+/* Hidden on desktop, shown on mobile (see section 14) */
+.nav-toggle,
+.nav-burger {
+  display: none;
+}
+
+/* ---------- 6. BUTTONS ---------- */
+.btn {
+  display: inline-block;
+  padding: 14px 32px;
+  background: var(--gold);
+  color: #15110a;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--gold-light);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold-light);
+  border: 1px solid var(--gold);
+}
+
+.btn-outline:hover {
+  background: var(--gold);
+  color: #15110a;
+}
+
+.nav-links .btn {
+  color: #15110a;
+  padding: 10px 20px;
+}
+
+
+/* Body Design */
+
+body {
+    background-color: #0c0c0c;
+    color: #f4ecd8;
+    font-family: Arial;
+    margin: 30px;
+}
+
+/* Headings */
+
+h1 {
+    color: #d4af5f;
+    text-align: center;
+}
+
+h2 {
+    color: #251b03;
+    text-align: center;
+    background-color: #f1c6687e;
+}
+
+/* Paragraphs */
+
+p {
+    color: #b9ae94;
+    text-align: center;
+    
+}
+
+/* Form Design */
+
+input, select, textarea {
+    background-color: #161616;
+    color: white;
+    padding: 10px;
+    border: 1px solid #d4af5f;
+}
+
+/* Button Design */
+
+button {
+    background-color: #d4af5f;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button Hover */
+
+button:hover {
+    background-color: #ecd596;
+}
+
+/* Footer Design */
+
+footer {
+    background-color: #161616;
+    padding: 25px;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-info div {
+    width: 33.33%;
+}
+
+.footer-info div:first-child {
+    text-align: left;
+}
+
+.footer-info div:nth-child(2) {
+    text-align: center;
+}
+
+.footer-info div:last-child {
+    text-align: right;
+}
+
+.footer-info h3 {
+    color: #d4af5f;
+}
+
+.footer-info p,
+.footer-info a {
+    color: #f4ecd8;
+    text-decoration: none;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #a8832f;
+}
