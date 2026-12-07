@@ -11,7 +11,8 @@
 
 <body>
 
-  <!-- ===== HEADER ===== -->
+  <!------ HEADER ------->
+
   <header class="site-header">
     <div class="container nav">
 
@@ -20,6 +21,7 @@
       </a>
 
       <!-- Keep the checkbox and label BEFORE the <ul> -->
+
       <input type="checkbox" id="nav-toggle" class="nav-toggle">
       <label for="nav-toggle" class="nav-burger">Menu</label>
 
@@ -38,7 +40,8 @@
 
   <main>
 
-    <!-- ===== PAGE TITLE ===== -->
+    <!------PAGE TITLE ------->
+
     <section class="page-hero">
       <div class="container">
         <h1>Contact &amp; orders</h1>
@@ -47,132 +50,167 @@
     </section>
 
 
-    <!-- ===== TWO FORMS SIDE BY SIDE =====
-         Left column:  pickup order form  (id="order")
-         Right column: message form + contact card (id="message")
+    <!------ TWO FORMS SIDE BY SIDE ------->
 
-         How the forms work: when someone clicks Send, their own email app
-         opens with the answers filled in (that is what "mailto:" does).
-         "required" means the browser won't send until the field is filled.
-         Each <label for="x"> connects to the input with id="x". -->
-    <section class="section" id="order">
-      <div class="container split split-top">
+    Left column: pickup order form (id="order")
+    Right column: message form + contact card (id="message")
+
+    How the forms work: when someone clicks Send, their own email app
+    opens with the answers filled in (that is what "mailto:" does).
+    "required" means the browser won't send until the field is filled.
+    Each <label for="x"> connects to the input with id="x". -->
+      <section class="section" id="order">
+        <div class="container split split-top">
 
 
-        <!-- LEFT: pickup order -->
-        <div class="stack">
+          <!-- LEFT: pickup order -->
 
-          <div>
-            <h2>Order for pickup</h2>
-            <p>Choose your items and a pickup time. Your email app opens with the order filled in. Send it and we will
-              confirm by reply.</p>
-          </div>
-
-          <form action="mailto:hello@cozycupco.com?subject=Pickup%20order" method="post" enctype="text/plain">
+          <div class="stack">
 
             <div>
-              <label for="o-name">Name</label>
-              <input id="o-name" name="Name" type="text" required>
+              <h2>Order for pickup</h2>
+              <p>Choose your items and a pickup time. Your email app opens with the order filled in. Send it and we will
+                confirm by reply.</p>
             </div>
 
-            <div>
-              <label for="o-phone">Phone</label>
-              <input id="o-phone" name="Phone" type="tel" required>
-            </div>
+            <form action="mailto:cozy@cozycupco.com?subject=Pickup%20order" method="post" enctype="text/plain">
 
-            <div>
-              <label for="o-loc">Pickup location</label>
-              <select id="o-loc" name="Pickup location">
-                <option>Brew Street</option>
-                <option>Riverside</option>
-                <option>Old Town</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="o-time">Pickup time</label>
-              <input id="o-time" name="Pickup time" type="time" required>
-            </div>
-
-            <!-- Tick boxes: the customer can pick more than one item -->
-            <fieldset>
-              <legend>Items</legend>
-              <div class="checks">
-                <label><input type="checkbox" name="Item" value="Oat Milk Latte"> Oat Milk Latte</label>
-                <label><input type="checkbox" name="Item" value="Cappuccino"> Cappuccino</label>
-                <label><input type="checkbox" name="Item" value="Cold Brew"> Cold Brew</label>
-                <label><input type="checkbox" name="Item" value="Masala Chai"> Masala Chai</label>
-                <label><input type="checkbox" name="Item" value="Salted Caramel Shake"> Salted Caramel Shake</label>
-                <label><input type="checkbox" name="Item" value="Almond Croissant"> Almond Croissant</label>
-                <label><input type="checkbox" name="Item" value="Banana Bread"> Banana Bread</label>
-                <label><input type="checkbox" name="Item" value="Coffee beans 250g"> Coffee beans 250g</label>
+              <div>
+                <label for="o-name">Name</label>
+                <input id="o-name" name="Name" type="text" required>
               </div>
-            </fieldset>
 
-            <div>
-              <label for="o-notes">Notes (quantities, milk, allergies)</label>
-              <textarea id="o-notes" name="Notes"></textarea>
-            </div>
+              <div>
+                <label for="o-phone">Phone</label>
+                <input id="o-phone" name="Phone" type="tel" required>
+              </div>
 
-            <button class="btn" type="submit">Send order</button>
+              <div>
+                <label for="o-loc">Pickup location</label>
+                <select id="o-loc" name="Pickup location">
+                  <option>123 Bahria Town, Karachi</option>
 
-          </form>
-        </div>
+                </select>
+              </div>
+
+              <div>
+                <label for="o-time">Pickup time</label>
+                <input id="o-time" name="Pickup time" type="time" required>
+              </div>
+
+              <!-- Tick boxes: the customer can pick more than one item -->
+
+              <fieldset>
+                <legend>Items</legend>
+                <div class="checks">
+
+                  <!------ Coffee ------->>
+
+                  <label><input type="checkbox" name="Item" value="Espresso"> Espresso</label>
+                  <label><input type="checkbox" name="Item" value="Americano"> Americano</label>
+                  <label><input type="checkbox" name="Item" value="Cappuccino"> Cappuccino</label>
+                  <label><input type="checkbox" name="Item" value="Oat Milk Latte"> Oat Milk Latte</label>
+                  <label><input type="checkbox" name="Item" value="Ethiopian Pour-over"> Ethiopian Pour-over</label>
+                  <label><input type="checkbox" name="Item" value="Cold Brew"> Cold Brew</label>
+
+                  <!------ Shakes ------->
+
+                  <label><input type="checkbox" name="Item" value="Classic Vanilla"> Classic Vanilla</label>
+                  <label><input type="checkbox" name="Item" value="Dark Chocolate"> Dark Chocolate</label>
+                  <label><input type="checkbox" name="Item" value="Salted Caramel"> Salted Caramel</label>
+                  <label><input type="checkbox" name="Item" value="Coffee Shake"> Coffee Shake</label>
+                  <label><input type="checkbox" name="Item" value="Strawberry"> Strawberry</label>
+                  <label><input type="checkbox" name="Item" value="Pistachio"> Pistachio</label>
+
+                  <!------ Teas ------->
+
+                  <label><input type="checkbox" name="Item" value="English Breakfast"> English Breakfast</label>
+                  <label><input type="checkbox" name="Item" value="Earl Grey"> Earl Grey</label>
+                  <label><input type="checkbox" name="Item" value="Green Jasmine"> Green Jasmine</label>
+                  <label><input type="checkbox" name="Item" value="Masala Chai"> Masala Chai</label>
+                  <label><input type="checkbox" name="Item" value="Peppermint"> Peppermint</label>
+                  <label><input type="checkbox" name="Item" value="Iced Peach Tea"> Iced Peach Tea</label>
+
+                  <!------ Snacks ------->
+
+                  <label><input type="checkbox" name="Item" value="Almond Croissant"> Almond Croissant</label>
+                  <label><input type="checkbox" name="Item" value="Blueberry Muffin"> Blueberry Muffin</label>
+                  <label><input type="checkbox" name="Item" value="Chocolate Chip Cookie"> Chocolate Chip Cookie</label>
+                  <label><input type="checkbox" name="Item" value="Avocado Toast"> Avocado Toast</label>
+                  <label><input type="checkbox" name="Item" value="Cheese Toastie"> Cheese Toastie</label>
+                  <label><input type="checkbox" name="Item" value="Banana Bread"> Banana Bread</label>
 
 
-        <!-- RIGHT: message form + direct contact -->
-        <div class="stack" id="message">
 
-          <div>
-            <h2>Send a message</h2>
-            <p>Questions, events or catering. We reply within one working day.</p>
+                </div>
+              </fieldset>
+
+              <div>
+                <label for="o-notes">Notes (quantities, milk, allergies)</label>
+                <textarea id="o-notes" name="Notes"></textarea>
+              </div>
+
+              <button class="btn" type="submit">Send order</button>
+
+            </form>
           </div>
 
-          <form action="mailto:hello@cozycupco.com?subject=Website%20message" method="post" enctype="text/plain">
+
+          <!-- RIGHT: message form + direct contact -->
+
+          <div class="stack" id="message">
 
             <div>
-              <label for="name">Name</label>
-              <input id="name" name="Name" type="text" required>
+              <h2>Send a message</h2>
+              <p>Questions, events or catering. We reply within one working day.</p>
             </div>
 
-            <div>
-              <label for="email">Email</label>
-              <input id="email" name="Email" type="email" required>
+            <form action="mailto:cozy@cozycupco.com?subject=Website%20message" method="post" enctype="text/plain">
+
+              <div>
+                <label for="name">Name</label>
+                <input id="name" name="Name" type="text" required>
+              </div>
+
+              <div>
+                <label for="email">Email</label>
+                <input id="email" name="Email" type="email" required>
+              </div>
+
+              <div>
+                <label for="topic">Topic</label>
+                <select id="topic" name="Topic">
+                  <option>General question</option>
+                  <option>Event or catering</option>
+                  <option>Feedback</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message-text">Message</label>
+                <textarea id="message-text" name="Message" required></textarea>
+              </div>
+
+              <button class="btn" type="submit">Send message</button>
+
+            </form>
+
+            <div class="card">
+              <h3>Reach us directly</h3>
+              <p>Email: <a href="mailto:cozy@cozycupco.com">cozy@cozycupco.com</a></p>
+              <p>Phone: <a href="tel:(+92) 3001234567">(+92) 3001234567</a></p>
             </div>
 
-            <div>
-              <label for="topic">Topic</label>
-              <select id="topic" name="Topic">
-                <option>General question</option>
-                <option>Event or catering</option>
-                <option>Feedback</option>
-              </select>
-            </div>
-
-            <div>
-              <label for="message-text">Message</label>
-              <textarea id="message-text" name="Message" required></textarea>
-            </div>
-
-            <button class="btn" type="submit">Send message</button>
-
-          </form>
-
-          <div class="card">
-            <h3>Reach us directly</h3>
-            <p>Email: <a href="mailto:hello@cozycupco.com">hello@cozycupco.com</a></p>
-            <p>Phone: <a href="tel:+15551234587">(555) 123-4587</a></p>
           </div>
 
         </div>
-
-      </div>
-    </section>
+      </section>
 
   </main>
 
 
-  <!-- ===== FOOTER ===== -->
+  <!------  FOOTER ------->
+
   <footer class="site-footer">
     <div class="container">
 
@@ -205,8 +243,8 @@
         <div>
           <h4>Contact</h4>
           <ul>
-            <li><a href="mailto:hello@cozycupco.com">hello@cozycupco.com</a></li>
-            <li><a href="tel:+15551234587">(555) 123-4587</a></li>
+            <li><a href="mailto:cozy@cozycupco.com">cozy@cozycupco.com</a></li>
+            <li><a href="tel:(+92) 3001234567">(+92) 3001234567</a></li>
             <li>
               <a href="https://instagram.com/cozycupco" target="_blank">Instagram</a> ·
               <a href="https://facebook.com/cozycupco" target="_blank">Facebook</a>
